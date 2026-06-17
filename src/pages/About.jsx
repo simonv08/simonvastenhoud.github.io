@@ -43,7 +43,7 @@ export default function About() {
               </div>
 
               {/* CV Download / Modal Trigger */}
-              <button
+              {/* <button
                 onClick={() => setShowCvModal(true)}
                 className="w-full flex items-center justify-center gap-2 
                            px-4 py-3 bg-(--accent) text-(--accent-text) rounded-lg 
@@ -51,7 +51,7 @@ export default function About() {
               >
                 <Download className="w-5 h-5" />
                 Download CV
-              </button>
+              </button> */}
             </div>
           </div>
 
